@@ -1,0 +1,1 @@
+savedcmd_/home/gautam/os_project/monitor.ko := ld -r -m elf_x86_64 -z noexecstack --build-id=sha1  -T scripts/module.lds -o /home/gautam/os_project/monitor.ko /home/gautam/os_project/monitor.o /home/gautam/os_project/monitor.mod.o
